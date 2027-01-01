@@ -34,8 +34,8 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tower-http = { version = "0.7", features = ["fs", "trace"] }
 unicode-normalization = "0.1"
-walkdir = "2"
-frankenstein = { version = "0.52", default-features = false }
+walkdir = "3"
+frankenstein = { version = "0.54", default-features = false }
 getrandom = "0.4"
 
 [dev-dependencies]
